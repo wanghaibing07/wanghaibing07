@@ -1,17 +1,97 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230" role="img" aria-labelledby="title desc">
-  <title id="title">从能运行，到能被可靠运维</title>
-  <desc id="desc">小冰ovo 的运维实践主页，深蓝背景与青色终端图案。</desc>
-  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#14253d"/><stop offset="1" stop-color="#263e57"/></linearGradient></defs>
-  <rect width="1000" height="230" rx="20" fill="url(#bg)"/>
-  <path d="M0 205H1000M805 0V230M880 0V230M955 0V230" stroke="#55758d" stroke-opacity=".2"/>
-  <rect x="42" y="39" width="5" height="146" rx="2" fill="#6ce0ca"/>
-  <g font-family="'Noto Sans CJK SC','Microsoft YaHei',sans-serif">
-    <text x="70" y="65" fill="#8fe7d9" font-size="17" letter-spacing="3">小冰ovo / 运维实践笔记</text>
-    <text x="68" y="120" fill="#f4f8fc" font-size="34" font-weight="700">从能运行，到能被可靠运维</text>
-    <text x="70" y="161" fill="#b8cbdc" font-size="19">自动化部署 · 故障排查 · 监控告警 · 恢复验证</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="256" viewBox="0 0 1200 256" role="img" aria-labelledby="title desc">
+  <title id="title">苏忠睿 · AI 应用与 Agent 工程 / 云原生运维与 AI 技术支持</title>
+  <desc id="desc">苏忠睿（wanghaibing07）GitHub 主页横幅：深圳常驻，展示 AI 应用与 Agent 工程、云原生运维与 AI 技术支持核心开源证据。</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="55%" stop-color="#111D35"/>
+      <stop offset="100%" stop-color="#0C1C2C"/>
+    </linearGradient>
+    <radialGradient id="glowBlue" cx="18%" cy="18%" r="45%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowTeal" cx="88%" cy="85%" r="48%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#14B8A6"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect width="1200" height="256" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="256" fill="url(#bgGrad)"/>
+    <rect width="1200" height="256" fill="url(#glowBlue)"/>
+    <rect width="1200" height="256" fill="url(#glowTeal)"/>
+
+    <!-- Subtle architectural grid -->
+    <g stroke="#94A3B8" stroke-opacity="0.08" stroke-width="1">
+      <path d="M0 64H1200M0 128H1200M0 192H1200"/>
+      <path d="M720 0V256M840 0V256M960 0V256M1080 0V256"/>
+    </g>
+
+    <!-- Left vertical dual-track accent bar -->
+    <rect x="40" y="34" width="5" height="188" rx="2.5" fill="url(#accentBar)"/>
+
+    <!-- Eyebrow status pill -->
+    <rect x="64" y="34" width="468" height="28" rx="14" fill="#1E293B" fill-opacity="0.88" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1"/>
+    <circle cx="81" cy="48" r="4.5" fill="#22C55E"/>
+    <text x="95" y="53" fill="#CBD5E1" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei','Segoe UI',sans-serif" font-size="12.5" font-weight="600">深圳本地常驻 · 2027 届已离校 · 专业前 3% · 可全职实习 6 个月+</text>
+
+    <!-- Name + Handle -->
+    <g font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei','Segoe UI',sans-serif">
+      <text x="64" y="114" fill="#F8FAFC" font-size="40" font-weight="800" letter-spacing="2">苏忠睿</text>
+      <text x="212" y="112" fill="#60A5FA" font-size="18" font-weight="600">@wanghaibing07</text>
+
+      <!-- Dual track headline -->
+      <text x="64" y="156" fill="#E2E8F0" font-size="20" font-weight="700">AI 应用与 Agent 工程</text>
+      <text x="276" y="156" fill="#64748B" font-size="20" font-weight="700">·</text>
+      <text x="296" y="156" fill="#5EEAD4" font-size="20" font-weight="700">云原生运维与 AI 技术支持</text>
+
+      <!-- Engineering principle tagline -->
+      <text x="64" y="192" fill="#94A3B8" font-size="14.5" font-weight="500">把 LLM Tool Calling、防幻觉校验、RAG 数据工程与 Linux / K8s 可靠性做到生产可复现</text>
+
+      <!-- Stack micro tags -->
+      <text x="64" y="220" fill="#64748B" font-size="12.5" font-weight="600">Python 3.12 · FastAPI · Tool Calling · RAG · Docker · Kubernetes · Rocky Linux · MySQL · CI/CD</text>
+    </g>
+
+    <!-- Right 2x2 Quantified Evidence Grid -->
+    <g font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei','Segoe UI',sans-serif">
+      <!-- Card 1 -->
+      <rect x="728" y="34" width="214" height="88" rx="10" fill="#0F172A" fill-opacity="0.82" stroke="#3B82F6" stroke-opacity="0.45" stroke-width="1"/>
+      <rect x="728" y="34" width="214" height="3" rx="1.5" fill="#3B82F6"/>
+      <text x="744" y="69" fill="#93C5FD" font-size="20" font-weight="800">212 CI Tests</text>
+      <text x="744" y="92" fill="#CBD5E1" font-size="12.5" font-weight="500">三模块生产平台 5/5 全绿</text>
+      <text x="744" y="110" fill="#64748B" font-size="11.5">12 轮 DB 迁移 · 云端托管</text>
+
+      <!-- Card 2 -->
+      <rect x="956" y="34" width="214" height="88" rx="10" fill="#0F172A" fill-opacity="0.82" stroke="#14B8A6" stroke-opacity="0.45" stroke-width="1"/>
+      <rect x="956" y="34" width="214" height="3" rx="1.5" fill="#14B8A6"/>
+      <text x="972" y="69" fill="#5EEAD4" font-size="20" font-weight="800">0 越权 / 0 幻觉</text>
+      <text x="972" y="92" fill="#CBD5E1" font-size="12.5" font-weight="500">55 场景真实+离线评测</text>
+      <text x="972" y="110" fill="#64748B" font-size="11.5">18 项 RBAC 拒绝验证</text>
+
+      <!-- Card 3 -->
+      <rect x="728" y="134" width="214" height="88" rx="10" fill="#0F172A" fill-opacity="0.82" stroke="#3B82F6" stroke-opacity="0.45" stroke-width="1"/>
+      <rect x="728" y="134" width="214" height="3" rx="1.5" fill="#3B82F6"/>
+      <text x="744" y="169" fill="#93C5FD" font-size="20" font-weight="800">9,301 真实语料</text>
+      <text x="744" y="192" fill="#CBD5E1" font-size="12.5" font-weight="500">脱敏 414 处 · 零隐私泄漏</text>
+      <text x="744" y="210" fill="#64748B" font-size="11.5">138 QA · 54 RAG · 10 SOP</text>
+
+      <!-- Card 4 -->
+      <rect x="956" y="134" width="214" height="88" rx="10" fill="#0F172A" fill-opacity="0.82" stroke="#14B8A6" stroke-opacity="0.45" stroke-width="1"/>
+      <rect x="956" y="134" width="214" height="3" rx="1.5" fill="#14B8A6"/>
+      <text x="972" y="169" fill="#5EEAD4" font-size="20" font-weight="800">36× SQL / 39 RPS</text>
+      <text x="972" y="192" fill="#CBD5E1" font-size="12.5" font-weight="500">50 万行 30.55→0.84 ms</text>
+      <text x="972" y="210" fill="#64748B" font-size="11.5">K8s 42 RPS 饱和拐点定位</text>
+    </g>
+
+    <!-- Subtle outer inner-border for crisp contrast on dark GitHub theme -->
+    <rect x="0.5" y="0.5" width="1199" height="255" rx="15.5" fill="none" stroke="#334155" stroke-opacity="0.7" stroke-width="1"/>
   </g>
-  <rect x="768" y="54" width="177" height="119" rx="12" fill="#101f32" stroke="#6ce0ca" stroke-opacity=".45"/>
-  <circle cx="785" cy="70" r="3" fill="#b5c6d7"/><circle cx="798" cy="70" r="3" fill="#b5c6d7"/><circle cx="811" cy="70" r="3" fill="#b5c6d7"/>
-  <path d="M790 96L808 108L790 120M822 121H847" stroke="#6ce0ca" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M790 146H834M844 146H919" stroke="#7494af" stroke-width="4" stroke-linecap="round"/>
 </svg>
